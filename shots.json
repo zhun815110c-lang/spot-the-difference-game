@@ -1,0 +1,5 @@
+[
+  { "name": "1-cozy-room.png", "query": "?autostart&level=0&found" },
+  { "name": "2-garden.png", "query": "?autostart&level=2&found" },
+  { "name": "3-under-stars.png", "query": "?autostart&level=5&found" }
+]
